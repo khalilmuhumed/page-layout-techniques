@@ -24,13 +24,14 @@ This workshop demonstrates:
 
 ## Folder Structure
 Page Layout Techniques/
-│── index.html
-│── style.css
+index.html
+style.css
+README.md
 
 ---
 
 ## Live Demo
-**GitHub Pages:** (add link after publishing)  
+**GitHub Pages:** (https://khalilmuhumed.github.io/page-layout-techniques/)  
 
 ---
 
